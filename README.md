@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey there, I'm Lopez6999 💻
 
-<!--
-**Lopez6999/Lopez6999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Powered by coffee and curiosity. Software architect.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Conversational Hindi
+- 🌱 Learning Polish and Romanian
+- 🔭 Currently building a tool that scratches my own itch
+- 🔨 Building a weekend experiment
+- 📍 Around Austin, TX
+- 📚 Learning OCaml and Rust
+- Into mechanical keyboards
+- Always up for a good book recommendation
+- ⚡ I think naming things is the hard part.
+- `Swift & iOS`
+- `SQL & PostgreSQL`
+- `Python, Go & Rust`
+- `TypeScript`
+- `TypeScript & Node.js`
+- `C++ & Python`
